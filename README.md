@@ -81,3 +81,5 @@ Read the FAQ
 Use our support systems
 - If you have find any questions not handled by this document or the FAQ you can post a message in the [NXC Social Networks: Project Forums](http://projects.ez.no/nxc_social_networks/forum/general)
 - If you find a bug or defect, please report it to the [NXC Social Networks: Issue Tracker](https://github.com/nxc/nxc_social_networks/issues)
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
