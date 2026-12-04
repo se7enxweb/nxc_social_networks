@@ -180,7 +180,7 @@ class LinkedIn {
    * Explicitly clears LinkedIn object from memory upon destruction.
 	 */
   public function __destruct() {
-    unset($this);
+    // unset($this) only removed the local name and is a fatal error since PHP 7.1; nothing else to clear
 	}
 
 	/**
